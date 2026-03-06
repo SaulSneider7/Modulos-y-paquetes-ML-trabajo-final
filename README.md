@@ -100,7 +100,7 @@ Responder las siguientes preguntas:
 
 - 10 productos
 - 5 ciudades
-- 30 registros
+- 30 regiones
 
 2. Generar los siguientes gráficos adicionales:
 
